@@ -1,6 +1,6 @@
 # Hi, I'm Deepak Menon
 
-CS/AI student in Johor Bahru. I build AI systems for places where mistakes are expensive: production incidents, medical imaging, and private data.
+CS/AI student in Johor Bahru. Currently studying at Sri Sathya Sai Institute of Higher Learning, BS Hons Computer Science Minor in Data Science.  I build AI systems for places where mistakes are expensive: production incidents, medical imaging, and private data.
 
 ## Featured projects
 
